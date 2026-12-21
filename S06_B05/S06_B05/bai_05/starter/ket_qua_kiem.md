@@ -7,7 +7,7 @@ Trình duyệt và phiên bản (chrome://version hoặc edge://version): ...
 | Việc kiểm | Kết quả bạn thấy |
 |---|---|
 | `python kiem_tra.py` (số mục đạt) | 80/80 |
-| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | No Error Found|
+| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | 503 Service Unavailable|
 | Trình kiểm CSS của W3C, tệp `css/style.css` (số lỗi) | No Error Found |
 | Tương phản chữ "Gửi tệp in" trên nút chính (tỷ lệ DevTools ghi) | 10.17 |
 | Tương phản câu dẫn trong khối tiêu đề lớn (tỷ lệ DevTools ghi) | 8.59 |
